@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; --color-ink: 8 15 30; --color-paper: 18 28 48; --color-surface: 13 23 41; --color-elevated: 24 39 64; --color-text: 241 245 249; --color-muted: 148 163 184; --color-line: 51 65 85; --color-accent: 56 189 248; }
+.light { color-scheme: light; --color-ink: 15 23 42; --color-paper: 248 250 252; --color-surface: 255 255 255; --color-elevated: 241 245 249; --color-text: 15 23 42; --color-muted: 71 85 105; --color-line: 203 213 225; --color-accent: 2 132 199; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: rgb(var(--color-paper)); color: rgb(var(--color-text)); font-family: var(--font-inter), sans-serif; transition: background-color .25s, color .25s; }
+::selection { background: rgb(var(--color-accent)); color: rgb(var(--color-ink)); }
+*:focus-visible { outline: 2px solid rgb(var(--color-accent)); outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
+@layer components {
+	.btn-primary { @apply inline-flex items-center gap-2 rounded-control bg-accent px-5 py-3 text-sm font-semibold text-ink shadow-glow transition hover:-translate-y-0.5 hover:brightness-110; }
+	.btn-secondary { @apply inline-flex items-center gap-2 rounded-control border border-line px-5 py-3 text-sm font-semibold text-text transition hover:border-accent hover:text-accent; }
+	.card { @apply rounded-card border border-line bg-surface shadow-card; }
+}

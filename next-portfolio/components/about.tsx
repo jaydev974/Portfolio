@@ -1,0 +1,6 @@
+import { SectionHeading } from './section-heading'
+import { Reveal } from './motion'
+
+export function About() {
+  return <section id="about" className="border-y border-line bg-surface"><Reveal><div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-6 py-section md:grid-cols-12"><SectionHeading eyebrow="A little context" title="Ideas are only useful" accent="when they move." /><p className="col-span-full text-2xl leading-9 tracking-[-0.04em] text-text md:col-span-7 md:text-3xl">My work lives at the intersection of analytical thinking and human-centered software. I enjoy learning how a system behaves, finding the signal inside the noise, then building something that makes the answer easier to act on.</p><div className="col-span-full border-t border-line md:col-span-4 md:col-start-9"><div className="border-b border-line py-5"><span className="font-mono text-xs uppercase text-muted">Currently</span><p className="mt-3 text-sm leading-6 text-text">B.Sc. Computer Science &amp; Data Science</p></div><div className="py-5"><span className="font-mono text-xs uppercase text-muted">Interested in</span><p className="mt-3 text-sm leading-6 text-text">Machine learning<br />Data products<br />Full-stack systems</p></div></div></div></Reveal></section>
+}
