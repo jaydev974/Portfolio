@@ -1,50 +1,352 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#101010" />
-    <meta name="description" content="Jaydev Kale is a data science and software engineering student building useful, intelligent digital products." />
-    <title>Jaydev Kale | Data & Software</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="app" id="app">
-      <div class="grain" aria-hidden="true"></div>
-      <header class="nav-wrap">
-        <nav class="nav shell" aria-label="Primary navigation">
-          <a class="wordmark" href="#top">JK<span>.</span></a>
-          <div class="nav-links" id="nav-links">
-            <a href="#about">About</a><a href="#work">Work</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
-          </div>
-          <div class="nav-actions">
-            <button class="icon-button" id="theme-toggle" aria-label="Use light mode">☼</button>
-            <a class="nav-cta" href="#contact">Let&apos;s talk <span>↗</span></a>
-            <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
-          </div>
-        </nav>
-      </header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jaydev Kale - Data Scientist & Software Engineer. Building intelligent products at the intersection of data, systems, and human needs.">
+    <meta name="theme-color" content="#0a0e17">
+    <meta name="color-scheme" content="dark light">
+    <title>Jaydev Kale | Data Scientist & Software Engineer</title>
+    
+    <!-- Google Fonts: Inter for body, Space Grotesk for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated grain background -->
+    <div class="grain" aria-hidden="true"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#hero" class="navbar-logo" aria-label="Jaydev Kale, back to top">
+                <span class="logo-text">JK<span class="logo-dot">.</span></span>
+            </a>
+            
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navbarMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="#about" class="navbar-link">About</a>
+                <a href="#skills" class="navbar-link">Skills</a>
+                <a href="#projects" class="navbar-link">Projects</a>
+                <a href="#experience" class="navbar-link">Experience</a>
+                <a href="#certificates" class="navbar-link">Certificates</a>
+                <a href="#contact" class="navbar-link">Contact</a>
+            </div>
+            
+            <div class="navbar-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <a href="Jaydev_Kale_DataScience_Resume.pdf" class="btn-secondary btn-sm" download aria-label="Download resume">
+                    Resume
+                </a>
+            </div>
+        </div>
+    </nav>
 
-      <main id="top">
-        <section class="hero shell">
-          <div class="hero-copy">
-            <p class="eyebrow"><span class="pulse"></span> Available for opportunities</p>
-            <h1>Building with data.<br><em>Thinking in systems.</em></h1>
-            <p class="hero-text">I&apos;m Jaydev Kale, a data science student and software engineer in the making. I turn messy questions into useful products, clear dashboards, and better decisions.</p>
-            <div class="hero-actions"><a class="button primary" href="#work">See my work <span>↗</span></a><a class="button secondary" href="Jaydev_Kale_DataScience_Resume.pdf" download>↓ Resume</a></div>
-            <div class="social-row"><a href="https://github.com" aria-label="GitHub">GH</a><a href="https://linkedin.com" aria-label="LinkedIn">in</a><a href="mailto:jaydevkale@example.com" aria-label="Email">@</a><span class="location">⌖ Pune, India</span></div>
-          </div>
-          <div class="hero-art" aria-label="Abstract portrait placeholder"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="portrait"><span>JK</span></div><div class="art-label label-top">DATA / 01</div><div class="art-label label-bottom">CURIOUS BY DEFAULT</div></div>
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-eyebrow"><span class="eyebrow-pulse"></span> Available for opportunities</p>
+                    
+                    <h1 class="hero-title">
+                        Building 
+                        <span class="role-text">
+                            <span class="role-item">intelligent systems</span>
+                            <span class="role-item">with data</span>
+                            <span class="role-item">that matter</span>
+                        </span>
+                    </h1>
+                    
+                    <p class="hero-description">
+                        I’m Jaydev Sopan Kale, a data science postgraduate student focused on building practical machine learning solutions that turn messy data into clear business value. My work spans predictive modeling, NLP, deep learning, and data analysis across the full workflow from preprocessing to evaluation.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn-primary">
+                            Explore My Work <span>↓</span>
+                        </a>
+                        <a href="Jaydev_Kale_DataScience_Resume.pdf" class="btn-secondary" download>
+                            Download Resume
+                        </a>
+                    </div>
+                    
+                    <div class="hero-socials">
+                        <a href="https://github.com/jaydev974" aria-label="GitHub" class="social-link">GitHub</a>
+                        <a href="https://linkedin.com/in/jaydev-kale" aria-label="LinkedIn" class="social-link">LinkedIn</a>
+                        <a href="mailto:jaydevkale1011@gmail.com" aria-label="Email" class="social-link">Email</a>
+                        <span class="location">📍 Pune, Maharashtra, India</span>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="hero-gradient-box"></div>
+                    <svg class="hero-dots" viewBox="0 0 200 200" aria-hidden="true">
+                        <defs>
+                            <pattern id="dot-pattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                                <circle cx="10" cy="10" r="1.5" fill="currentColor" opacity="0.3"/>
+                            </pattern>
+                        </defs>
+                        <rect width="200" height="200" fill="url(#dot-pattern)"/>
+                    </svg>
+                </div>
+            </div>
         </section>
 
-        <section class="signal-band"><div class="shell signal-grid"><div><strong>01</strong><span>Data curious</span></div><div><strong>02</strong><span>Product minded</span></div><div><strong>03</strong><span>Always learning</span></div></div></section>
-        <section class="section shell" id="about"><div class="section-heading"><p class="eyebrow">A little context</p><h2>Ideas are only useful<br><em>when they move.</em></h2></div><div class="about-grid"><p class="large-copy">My work lives at the intersection of analytical thinking and human-centered software. I enjoy learning how a system behaves, finding the signal inside the noise, then building something that makes the answer easier to act on.</p><div class="about-notes"><div><span>Currently</span><strong>B.Sc. Computer Science<br>&amp; Data Science</strong></div><div><span>Interested in</span><strong>Machine learning<br>Data products<br>Full-stack systems</strong></div></div></div></section>
-        <section class="section work-section shell" id="work"><div class="section-heading row-heading"><div><p class="eyebrow">Selected work</p><h2>Things I&apos;ve<br><em>made useful.</em></h2></div><p class="section-intro">A few projects where code, data, and a little stubborn curiosity met.</p></div><div class="filter-row" id="filters"></div><div class="project-grid" id="project-grid"></div></section>
-        <section class="section credentials-section" id="credentials"><div class="shell"><div class="section-heading"><p class="eyebrow">Proof of practice</p><h2>Learning in<br><em>public.</em></h2></div><div class="credential-list"><a class="credential" href="certificates/IBM%20AI%20Fundamental.pdf" target="_blank" rel="noreferrer"><span>01</span><strong>IBM</strong><p>AI Fundamentals</p><span>↗</span></a><a class="credential" href="certificates/TCS%20Mastercraft.pdf" target="_blank" rel="noreferrer"><span>02</span><strong>TCS MasterCraft</strong><p>Digital learning</p><span>↗</span></a><a class="credential" href="certificates/Anthropic%20AI%20Fluency.pdf" target="_blank" rel="noreferrer"><span>03</span><strong>Anthropic</strong><p>AI Fluency</p><span>↗</span></a><a class="credential" href="certificates/Forage%20Certificate.pdf" target="_blank" rel="noreferrer"><span>04</span><strong>Forage</strong><p>Industry simulation</p><span>↗</span></a><a class="credential" href="certificates/Java%20By%20Kiran.pdf" target="_blank" rel="noreferrer"><span>05</span><strong>Java By Kiran</strong><p>Java development</p><span>↗</span></a><a class="credential" href="certificates/OJT%20Training%20Cerificate.pdf" target="_blank" rel="noreferrer"><span>06</span><strong>OJT</strong><p>Practical training</p><span>↗</span></a></div></div></section>
-        <section class="section contact-section shell" id="contact"><div class="contact-copy"><p class="eyebrow">Have a good question?</p><h2>Let&apos;s make<br><em>something matter.</em></h2><p>Whether you&apos;re looking for a curious collaborator, a data-minded engineer, or just want to say hello, my inbox is open.</p><a class="email-link" href="mailto:jaydevkale@example.com">jaydevkale@example.com ↗</a></div><form class="contact-form" id="contact-form"><label>Name<input required name="name" placeholder="Your name"></label><label>Email<input required type="email" name="email" placeholder="you@company.com"></label><label>Message<textarea required name="message" rows="4" placeholder="Tell me a little about it..."></textarea></label><button class="button primary" type="submit">Send message ↗</button></form></section>
-      </main>
-      <footer class="footer shell"><span>© 2026 Jaydev Kale</span><span>Designed &amp; built with intent.</span><a href="#top">Back to top ↑</a></footer>
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">Get to know me</p>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-content">
+                        <p class="about-text">
+                            I am a Data Science postgraduate student with hands-on experience building end-to-end ML pipelines across classification, deep learning, and NLP problem spaces. I enjoy turning raw data into clear insights, building predictive systems, and creating tools that help people make smarter decisions.
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <h4>Currently</h4>
+                                <p>M.Sc. Data Science (2025 – Present)</p>
+                            </div>
+                            <div class="highlight-item">
+                                <h4>Education</h4>
+                                <p>B.Sc. Computer Science, Savitribai Phule Pune University • CGPA: 8.18/10</p>
+                            </div>
+                            <div class="highlight-item">
+                                <h4>Focus</h4>
+                                <p>Machine Learning • NLP • Predictive Modeling • Data Analytics</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-photo">
+                        <div class="photo-placeholder">
+                            <img src="assets/profile.jpg" alt="Jaydev Kale portrait" class="headshot">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">Tools & Technologies</p>
+                    <h2 class="section-title">Skills</h2>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Programming</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip">Python</span>
+                            <span class="skill-chip">SQL</span>
+                            <span class="skill-chip">JavaScript</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Machine Learning</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip">Scikit-Learn</span>
+                            <span class="skill-chip">XGBoost</span>
+                            <span class="skill-chip">Random Forest</span>
+                            <span class="skill-chip">TensorFlow</span>
+                            <span class="skill-chip">Keras</span>
+                            <span class="skill-chip">NLP</span>
+                            <span class="skill-chip">LSTM</span>
+                            <span class="skill-chip">Deep Learning</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Analytics & Visualization</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip">Pandas</span>
+                            <span class="skill-chip">NumPy</span>
+                            <span class="skill-chip">EDA</span>
+                            <span class="skill-chip">Power BI</span>
+                            <span class="skill-chip">Matplotlib</span>
+                            <span class="skill-chip">Seaborn</span>
+                            <span class="skill-chip">Streamlit</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Tools</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip">Git</span>
+                            <span class="skill-chip">GitHub</span>
+                            <span class="skill-chip">MySQL</span>
+                            <span class="skill-chip">VS Code</span>
+                            <span class="skill-chip">Jupyter Notebook</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">Selected Work</p>
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-description">A selection of projects where code, data, and curiosity converged.</p>
+                </div>
+                
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- Projects will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section experience">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">Career Path</p>
+                    <h2 class="section-title">Experience & Education</h2>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <p class="timeline-date">2025 – Present</p>
+                            <h4>M.Sc. Data Science</h4>
+                            <p class="timeline-company">Dr. D. Y. Patil Arts, Commerce & Science College, Pune</p>
+                            <p>Advanced study in data science with an emphasis on applied machine learning, analytics, and real-world modeling workflows.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <p class="timeline-date">2022 – 2025</p>
+                            <h4>B.Sc. Computer Science</h4>
+                            <p class="timeline-company">Savitribai Phule Pune University</p>
+                            <p>Completed undergraduate study in computer science with CGPA 8.18/10.00 and a strong foundation in programming and analytical problem solving.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <p class="timeline-date">Aug 2025 – Dec 2025</p>
+                            <h4>Data Analytics Virtual Intern</h4>
+                            <p class="timeline-company">Deloitte Australia (Forage)</p>
+                            <p>Analyzed business datasets, applied EDA and statistical analysis, and translated findings into decision-ready recommendations for stakeholder reporting.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <p class="timeline-date">2025</p>
+                            <h4>Data Science Trainee</h4>
+                            <p class="timeline-company">VSpirel Innovations</p>
+                            <p>Completed a 120-hour on-the-job training focused on machine learning and data analytics, including SQL data preprocessing and predictive modeling.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="section certificates">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">Credentials</p>
+                    <h2 class="section-title">Certificates & Achievements</h2>
+                </div>
+                
+                <div class="certificates-grid" id="certificatesGrid">
+                    <!-- Certificates will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-text">
+                        <p class="section-eyebrow">Get In Touch</p>
+                        <h2 class="section-title">Let's Work Together</h2>
+                        <p class="contact-description">
+                            Whether you're interested in collaborating, have a question, or just want to chat about data and 
+                            engineering, I'd love to hear from you.
+                        </p>
+                        <a href="mailto:jaydevkale1011@gmail.com" class="email-link">
+                            jaydevkale1011@gmail.com ↗
+                        </a>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="you@company.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required rows="5" placeholder="Tell me about it..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            Send Message <span>↗</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Jaydev Kale. Designed & built with intent.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/jaydev974" aria-label="GitHub">GitHub</a>
+                    <a href="https://linkedin.com/in/jaydev-kale" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="mailto:jaydevkale1011@gmail.com" aria-label="Email">Email</a>
+                </div>
+                <a href="#hero" class="back-to-top" aria-label="Back to top">Back to Top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal for Certificates -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-labelledby="lightbox-title">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close modal">✕</button>
+        <div class="lightbox-content">
+            <iframe id="lightboxFrame" title="Certificate preview"></iframe>
+        </div>
     </div>
+
     <script src="script.js"></script>
-  </body>
+</body>
 </html>
